@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c54d386bad32f97d05459de7ac74e5b3, type: 3}
+  m_Name: Balance
+  m_EditorClassIdentifier: 
+  rules:
+    speed: 8
+    jump: 3.5
+    gravity: 34
+    fall: 1.55
+    coyote: 0.12
+    buffer: 0.12
+    dashRange: 3
+    dashTime: 0.15
+    cooldown: 0.6
+    evade: 0.1
+    health: 1
+    enemyHP: 2
+    heavyDamage: 2
+    weakDamage: 1
+    enemyDamage: 1
+    chargeTime: 0.6
+    arrowMin: 18
+    arrowMax: 45
+    recovery: 0.25
+    drawMove: 0.65
+    arrowGravity: 15
+    lethal: 0.8
+    view: 10
+    cone: 100
+    detect: 0.7
+    close: 0.2
+    decay: 1.5
+    search: 5
+    alarm: 8
+    patrol: 1.25
+    chase: 5.8
+    meleeWindup: 0.32
+    gunWindup: 0.64
+    shotSpeed: 19
+    footstep: 2.4
+    landing: 4
+    dashNoise: 5
+    impact: 7
+    stun: 0.24
+    hitPause: 0.04
+    trajectory: 1
+    shake: 1
+    hitStop: 1
